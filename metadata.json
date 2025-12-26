@@ -1,0 +1,5 @@
+{
+  "name": "MHXY Summon Simulator",
+  "description": "A comprehensive attribute simulator for Fantasy Westward Journey (梦幻西游) Summon Beasts, featuring equipment, neidan, and growth calculations.",
+  "requestFramePermissions": []
+}
